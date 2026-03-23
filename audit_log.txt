@@ -1,0 +1,28 @@
+[2026-03-19 10:27:43] STATUS:FAILED | SCORE:35.0% | THREAT:Possible Spoof: Mask/Photo/Replay | Static/Photo | Static/Video | DETAILS:Challenge: TURN_LEFT, BPM: 0.0
+[2026-03-19 10:27:48] STATUS:FAILED | SCORE:35.0% | THREAT:Possible Spoof: Mask/Photo/Replay | Static/Photo | Static/Video | DETAILS:Challenge: TILT_UP, BPM: 0.0
+[2026-03-19 10:27:53] STATUS:FAILED | SCORE:35.0% | THREAT:Possible Spoof: Mask/Photo/Replay | Static/Photo | Static/Video | DETAILS:Challenge: TILT_UP, BPM: 0.0
+[2026-03-19 10:27:58] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: BLINK, BPM: 131.4
+[2026-03-19 10:28:03] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: BLINK, BPM: 133.9
+[2026-03-19 10:28:08] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: BLINK, BPM: 138.5
+[2026-03-19 10:28:13] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: SMILE, BPM: 139.4
+[2026-03-19 10:28:18] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: BLINK, BPM: 121.0
+[2026-03-19 10:28:24] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: BLINK, BPM: 115.2
+[2026-03-19 10:28:29] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: TILT_UP, BPM: 111.6
+[2026-03-19 10:28:34] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: TILT_UP, BPM: 110.8
+[2026-03-19 10:28:39] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: BLINK, BPM: 107.5
+[2026-03-19 10:28:44] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: TILT_UP, BPM: 123.7
+[2026-03-19 10:28:49] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: TILT_UP, BPM: 96.2
+[2026-03-19 10:28:54] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: BLINK, BPM: 110.5
+[2026-03-19 10:28:59] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: BLINK, BPM: 119.0
+[2026-03-19 10:29:04] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: BLINK, BPM: 116.5
+[2026-03-19 10:29:09] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: BLINK, BPM: 101.4
+[2026-03-19 10:29:14] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: BLINK, BPM: 109.1
+[2026-03-19 10:29:19] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: TURN_RIGHT, BPM: 120.0
+[2026-03-19 10:29:25] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: SMILE, BPM: 91.3
+[2026-03-19 10:29:30] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: SMILE, BPM: 123.1
+[2026-03-19 10:29:35] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: BLINK, BPM: 114.9
+[2026-03-19 10:29:40] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: BLINK, BPM: 114.1
+[2026-03-19 10:29:52] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: SMILE, BPM: 105.9
+[2026-03-19 10:29:57] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: TILT_UP, BPM: 115.2
+[2026-03-19 10:30:04] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: TURN_RIGHT, BPM: 125.9
+[2026-03-19 10:30:09] STATUS:FAILED | SCORE:60.0% | THREAT:Possible Spoof: Static/Photo | Static/Video | DETAILS:Challenge: TURN_RIGHT, BPM: 97.7
